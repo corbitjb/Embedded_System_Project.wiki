@@ -14,10 +14,10 @@ I created an app with 4 arrows (one for each cardinal direction) to be used to c
 Finally a circuit was built to test the code. After some tinkering, it was implemented successfully. This left the task of making the car look more like a car. After moving the circuit to a mobile platform and re-wiring it, it no longer worked. There were issues with inconsistent Bluetooth connectivity. All of the issues went away when I added a decoupling capacitor. This was an extremely important step.  
   
 ### Screenshot of App
-[insert image of app here]  
+![Screenshot of app interface](https://github.com/corbitjb/Embedded_System_Project/blob/images_for_wiki/app_screenshot.jpg)
   
 ### Fritzing Diagram
-[insert diagram here]  
+![Fritzing Diagram of Project](https://github.com/corbitjb/Embedded_System_Project/blob/images_for_wiki/ard_bt.jpg)
   
 ### Parts List  
 Arduino Uno  
